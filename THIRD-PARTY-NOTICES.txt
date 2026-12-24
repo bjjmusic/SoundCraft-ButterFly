@@ -1,0 +1,10 @@
+ptxconv.exe is built from ptx-session-kit (c) 2026 John Forward (jbl>>FF) / knobmob prod., MIT License.
+https://github.com/knobmob/ptx-session-kit
+Local modification: preserve the full 32-byte BWF UMID read from WAV bext chunks when writing PTX audio
+file descriptors. See LICENSES/ptx-session-kit-LICENSE.txt and the source patch in LICENSES.
+The SoundCraft PTX reader/import path and AAF export path are separate components.
+Additional runtime notices
+Python: python/LICENSE.txt
+pyaaf2: vendor/pyaaf2-1.7.1.dist-info/LICENSE
+FFmpeg is not distributed in this RC1 package.
+See NOTICE and ATTRIBUTION.md for upstream credits.
